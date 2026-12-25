@@ -1,6 +1,12 @@
-venv/
-.venv
-.idea
-.idea/
+# Python
 **/__pycache__/
 *.pyc
+venv/
+.venv/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
