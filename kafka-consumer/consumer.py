@@ -8,7 +8,7 @@ import os
 load_dotenv()
 
 
-mongo_uri = os.getenv("MONGO_URI", "mongodb://mongo-database:mongo-users-stor-password@mongodb:27017/")
+mongo_uri = os.getenv("MONGO_URI", "mongodb://localhost:27017/")
 mongo_database_name = os.getenv("MONGO_DATABASE_NAME", "users-stor")
 mongo_collection_name = os.getenv("MONGO_COLLECTION_NAME", "users")
 
